@@ -1,0 +1,9 @@
+[Unit]
+Description=Watch /lib/modules for changes (kernel updates)
+
+[Path]
+PathModified=/lib/modules
+# Optionally refine: PathExistsGlob=/lib/modules/*/build
+
+[Install]
+WantedBy=multi-user.target

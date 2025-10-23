@@ -1,0 +1,7 @@
+[Unit]
+Description=Rebuild LKRG module when kernel modules directory changes
+After=systemd-modules-load.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/lkrg-temp-rebuild.sh
